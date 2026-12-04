@@ -275,9 +275,7 @@ h2 {
   flex: 1;
 }
 
-.visualBooking small,
-.chatHead small,
-.calendar small {
+.visualBooking small {
   display: block;
   font-size: 12px;
   margin-top: 4px;
@@ -342,171 +340,6 @@ h2 {
 .demoSection,
 .pricing {
   background: #201e1b;
-}
-
-.demoGrid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
-  gap: 55px;
-  align-items: center;
-  max-width: 950px;
-  margin: auto;
-}
-
-.phone {
-  background: #e6e0d5;
-  color: #252521;
-  border: 1px solid #66594a;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 20px 60px #0005;
-}
-
-.chatHead {
-  background: #204b40;
-  color: white;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 16px;
-}
-
-.chatHead div {
-  flex: 1;
-}
-
-.avatar {
-  background: #fff;
-  color: #204b40;
-  border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  display: grid;
-  place-items: center;
-}
-
-.chatHead button {
-  background: none;
-  color: white;
-  border: 0;
-  padding: 8px;
-}
-
-.messages {
-  height: 285px;
-  overflow: auto;
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  background-image: radial-gradient(#b7ad9b44 1px, transparent 1px);
-  background-size: 18px 18px;
-}
-
-.bubble {
-  background: #fff;
-  border-radius: 10px 10px 10px 2px;
-  padding: 12px;
-  max-width: 86%;
-  font-size: 14px;
-  line-height: 1.55;
-  overflow-wrap: anywhere;
-}
-
-.user {
-  align-self: flex-end;
-  background: #d6e9c9;
-  border-radius: 10px 10px 2px 10px;
-}
-
-.choices {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  padding: 10px 12px;
-  min-height: 20px;
-}
-
-.choices button {
-  border: 1px solid #527b69;
-  background: #f9faf5;
-  color: #204b40;
-  border-radius: 20px;
-  padding: 7px 11px;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.chatForm {
-  display: flex;
-  gap: 8px;
-  padding: 12px;
-  background: #f3f0e9;
-}
-
-.chatForm input {
-  min-width: 0;
-  flex: 1;
-  border: 1px solid #d6d0c4;
-  border-radius: 24px;
-  padding: 11px 14px;
-  background: #fff;
-  color: #252521;
-}
-
-.chatForm button {
-  border: 0;
-  border-radius: 50%;
-  width: 44px;
-  background: #204b40;
-  color: white;
-  display: grid;
-  place-items: center;
-}
-
-.chatForm button:disabled {
-  opacity: 0.5;
-}
-
-.demoSide h3 {
-  font-size: 28px;
-  margin: 12px 0;
-}
-
-.demoSide > small {
-  display: block;
-  color: #ccc3b7;
-  line-height: 1.6;
-}
-
-.calendar {
-  background: #272421;
-  color: #f5f1e8;
-  border: 1px solid #50473d;
-  border-radius: 12px;
-  padding: 18px;
-  margin: 24px 0;
-}
-
-.calendar > div,
-.calendar article {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.calendar p {
-  font-size: 13px;
-  color: #d1c8bb;
-  margin-top: 14px;
-}
-
-.calendar article {
-  background: #d9f8e8;
-  color: #153b2c;
-  padding: 14px;
-  border-radius: 8px;
-  margin-top: 14px;
 }
 
 .video {
@@ -970,7 +803,6 @@ h2 {
   }
 
   .split,
-  .demoGrid,
   .control,
   .about,
   .faq {
@@ -1044,10 +876,6 @@ h2 {
 
   .footer {
     padding-bottom: 90px;
-  }
-
-  .messages {
-    height: 260px;
   }
 
   .video {
