@@ -122,7 +122,7 @@
 .heroInner {
   max-width: 1240px;
   margin: auto;
-  padding: 110px 32px 100px;
+  padding: 82px 32px 76px;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 52px;
@@ -303,7 +303,7 @@ h2 {
 }
 
 .section {
-  padding: 88px max(32px, calc((100% - 1176px) / 2));
+  padding: 64px max(32px, calc((100% - 1176px) / 2));
 }
 
 .section p {
@@ -322,7 +322,6 @@ h2 {
 
 .split h2,
 .faq h2,
-.control h2,
 .about h2 {
   margin: 15px 0;
 }
@@ -330,7 +329,7 @@ h2 {
 .heading {
   text-align: center;
   max-width: 760px;
-  margin: 0 auto 48px;
+  margin: 0 auto 36px;
 }
 
 .heading h2 {
@@ -387,9 +386,9 @@ h2 {
 }
 
 .features article {
-  padding: 28px;
+  padding: 22px;
   border: 1px solid #ffffff20;
-  border-radius: 18px;
+  border-radius: 14px;
   background: #ffffff04;
 }
 
@@ -431,39 +430,6 @@ h2 {
   color: #cec5b9;
 }
 
-.control {
-  display: grid;
-  grid-template-columns: 1fr 0.8fr;
-  gap: 60px;
-  align-items: center;
-}
-
-.commands {
-  background: #272421;
-  color: #f5f1e8;
-  border: 1px solid #50473d;
-  border-radius: 14px;
-  padding: 20px;
-}
-
-.commands div {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 15px;
-  border-bottom: 1px solid #ffffff20;
-  font-size: 13px;
-}
-
-.commands div:last-child {
-  border: 0;
-}
-
-.commands code {
-  color: #d8ad7b;
-  font-size: 14px;
-}
-
 .plans {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -475,8 +441,8 @@ h2 {
   min-width: 0;
   background: #272421;
   border: 1px solid #50473d;
-  border-radius: 20px;
-  padding: 32px;
+  border-radius: 16px;
+  padding: 26px;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -523,7 +489,7 @@ h2 {
 
 .price {
   color: #fff;
-  font-size: 48px;
+  font-size: 42px;
   font-weight: 800;
   letter-spacing: -2px;
   line-height: 1.1;
@@ -553,7 +519,7 @@ h2 {
 
 .plans ul {
   list-style: none;
-  padding: 16px 0;
+  padding: 12px 0;
   margin: 0;
   border-top: 1px solid #50473d;
   display: grid;
@@ -799,11 +765,10 @@ h2 {
   }
 
   .section {
-    padding: 58px 24px;
+    padding: 48px 24px;
   }
 
   .split,
-  .control,
   .about,
   .faq {
     grid-template-columns: 1fr;
@@ -862,16 +827,11 @@ h2 {
   }
 
   .section {
-    padding: 48px 20px;
+    padding: 40px 20px;
   }
 
   .plans article {
     padding: 23px;
-  }
-
-  .commands div {
-    padding: 12px 4px;
-    flex-wrap: wrap;
   }
 
   .footer {
