@@ -211,78 +211,114 @@ h2 {
 
 .heroVisual {
   min-width: 0;
-  background: radial-gradient(ellipse at 90% 0%, #54402d, #29241e 65%);
-  border: 1px solid #ffffff24;
-  border-radius: 24px;
-  padding: 30px;
-  box-shadow: 0 30px 90px #0006;
+  aspect-ratio: 1.12;
+  min-height: 430px;
+  max-height: 520px;
+  margin: 0;
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #211b16;
+  border: 1px solid #d8ad7b4d;
+  box-shadow: 0 30px 90px #0006;
 }
 
-.visualTop,
-.visualFoot {
+.heroPhoto {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(.72) saturate(.82) contrast(1.05);
+}
+
+.heroVisual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(110deg, #100e0bd1 0%, transparent 58%),
+    linear-gradient(0deg, #100e0bb8 0%, transparent 46%),
+    linear-gradient(145deg, #d8ad7b1c, transparent 55%);
+}
+
+.heroCards {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.heroCard {
+  position: absolute;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  gap: 12px;
+  width: min(226px, calc(100% - 36px));
+  padding: 13px 15px;
+  color: #f5f1e8;
+  background: #171614df;
+  border: 1px solid #d8ad7b66;
+  border-radius: 14px;
+  box-shadow: 0 12px 32px #0007;
+  backdrop-filter: blur(14px);
+  animation: heroCardFloat 5s ease-in-out infinite;
+}
+
+.heroCard:nth-child(1) {
+  top: 24px;
+  left: 22px;
+}
+
+.heroCard:nth-child(2) {
+  top: 50%;
+  right: 20px;
+  animation-delay: -1.7s;
+}
+
+.heroCard:nth-child(3) {
+  bottom: 24px;
+  left: 22px;
+  animation-delay: -3.2s;
+}
+
+.heroCard > svg {
+  flex: 0 0 auto;
   color: #d8ad7b;
-  font-size: 10px;
-  letter-spacing: 1.3px;
-  font-weight: 800;
 }
 
-.visualChat {
-  margin: 32px 0 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.visualLabel {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #d8cfc2;
-  font-size: 12px;
-}
-
-.visualChat p {
-  background: #f4f0e8;
-  color: #292521;
-  border-radius: 12px 12px 12px 2px;
-  padding: 13px 16px;
-  font-size: 14px;
-  line-height: 1.5;
-  max-width: 88%;
-}
-
-.visualChat p:nth-of-type(odd) {
-  align-self: flex-end;
-  background: #efe1cd;
-  border-radius: 12px 12px 2px 12px;
-}
-
-.visualBooking {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  padding: 17px;
-  background: #d9f8e8;
-  color: #153b2c;
-  border-radius: 12px;
-}
-
-.visualBooking div {
-  flex: 1;
-}
-
-.visualBooking small {
+.heroCard strong,
+.heroCard small {
   display: block;
-  font-size: 12px;
-  margin-top: 4px;
 }
 
-.visualFoot {
-  margin-top: 26px;
+.heroCard strong {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.heroCard small {
+  margin-top: 3px;
+  color: #d1c9bd;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+@keyframes heroCardFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
 }
 
 .strip {
@@ -809,7 +845,9 @@ h2 {
   }
 
   .heroVisual {
-    padding: 17px;
+    aspect-ratio: .92;
+    min-height: 360px;
+    max-height: 420px;
   }
 
   .hero h1 {
@@ -851,7 +889,4 @@ h2 {
     height: 32px;
   }
 
-  .visualTop {
-    font-size: 9px;
-  }
 }
